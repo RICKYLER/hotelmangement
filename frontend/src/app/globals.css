@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f7fb;
+  --foreground: #0f172a;
+  --card: rgba(255, 255, 255, 0.88);
+  --brand-navy: #07111f;
+  --brand-gold: #f5c158;
+  --brand-emerald: #0f766e;
+  --brand-sky: #0f4c81;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-cormorant);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-manrope), sans-serif;
+}
+
+::selection {
+  background: rgba(245, 193, 88, 0.25);
+}
+
+.page-copy h1,
+.page-copy h2,
+.page-copy h3 {
+  font-family: var(--font-cormorant), serif;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.65;
+}

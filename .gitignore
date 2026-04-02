@@ -1,0 +1,12 @@
+frontend/node_modules
+frontend/.next
+backend/.env
+backend/*.db
+backend/*.log
+frontend/.env.local
+backend/.pytest_cache
+backend/storage
+backend/tests/test.sqlite3
+backend/tests/uploads
+__pycache__
+*.pyc
